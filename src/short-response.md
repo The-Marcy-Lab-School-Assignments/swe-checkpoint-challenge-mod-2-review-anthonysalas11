@@ -15,12 +15,17 @@ For example, a `Notification` and an `EmailNotification` have an inheritance rel
 
 ### Response 1
 
-1. Your response...
-2. Your response...
-3. Your response...
-4. Your response...
-5. Your response...
-6. Your response...
+1. A `house` class and a `room` class demonstrates **composition** because a house has a room or many rooms, but a room is not a house.
+
+2. A `bicycle` class and a `vehicle` class show **inheritance** because a bicycle is a type of vehicle.
+
+3. A `school` class and a `teacher` class show us **composition** because a school has teachers, but a teacher is not a type of school
+
+4. A `penguin` class and a `bird` class demonstrate **inheritance** because a penguin is a type of bird
+
+5. an `order` class and an `orderItem` class show us **inheritance** because an ordered item (`orderItem`) is a type of order
+
+6. A `CheckingAccount` class and a `BankAccount` class are a great example of **inheritance** because a Checking Account is a type of Bank Account
 
 ---
 
@@ -34,9 +39,9 @@ b) In the `Library` class from Problem 2, the `books` and `checkedOut` arrays ar
 
 ### Response 2
 
-a) Your response...
+a) The point of making a property private is so that way we will only be able to manage it through the class method as opposed to external code.This way we protect the object from being manipulated in an unexpected way.
 
-b) Your response...
+b) The reason why `name`
 
 ---
 
@@ -54,27 +59,28 @@ class BankAccount {
 
   deposit(amount) {
     this.balance += amount;
-    this.transactions.push({ type: 'deposit', amount });
+    this.transactions.push({ type: "deposit", amount });
   }
 
   withdraw(amount) {
     this.balance -= amount;
-    this.transactions.push({ type: 'withdrawal', amount });
+    this.transactions.push({ type: "withdrawal", amount });
   }
 }
 
 // Example usage that demonstrates the problem:
 const account = new BankAccount("Alice", 1000);
-account.balance = 1000000;  // Uh oh! Anyone can modify the balance directly
-account.transactions = [];   // Uh oh! Transaction history can be erased
+account.balance = 1000000; // Uh oh! Anyone can modify the balance directly
+account.transactions = []; // Uh oh! Transaction history can be erased
 ```
 
 a) Identify which properties should be made private and explain why.
 
 b) Rewrite the `BankAccount` class with proper encapsulation. Include:
-   - Private properties where appropriate
-   - Getter methods to access private data
-   - Any necessary modifications to existing methods
+
+- Private properties where appropriate
+- Getter methods to access private data
+- Any necessary modifications to existing methods
 
 c) Explain why the `withdraw` method in the original code has a logic flaw, and fix it in your rewritten class.
 
